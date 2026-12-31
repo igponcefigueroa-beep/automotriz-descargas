@@ -1,13 +1,13 @@
 {
-  "codigo": 10,
-  "nombre": "1.6.2",
-  "archivo": "Automotriz-1.6.2.apk",
-  "tamano": 725660,
-  "sha256": "a1244f4a2c5f0d3e2e0956931d78ceac82ba290f9c0da0c3a422fecf2f1e8293",
+  "codigo": 11,
+  "nombre": "1.6.3",
+  "archivo": "Automotriz-1.6.3.apk",
+  "tamano": 727682,
+  "sha256": "c98e435d4234d4c859ea57f8dd2c134a84cf599f8443d5f3140180968c728a1a",
   "android": 26,
   "novedades": [
-    "Cabinas más grandes, con medidas de autos reales",
-    "Vidrios más altos y marcos más finos",
-    "En los autos grandes también crece la cabina"
+    "Cada auto se juzga por su tamaño, carrocería y precio",
+    "Puedes elegir a qué público apunta",
+    "Las partidas largas avanzan más rápido"
   ]
 }
