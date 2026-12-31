@@ -1,13 +1,14 @@
 {
-  "codigo": 7,
-  "nombre": "1.5.0",
-  "archivo": "Automotriz-1.5.0.apk",
-  "tamano": 714679,
-  "sha256": "0e70424303c158699be0e10333dd444f442ea7947f03cb0c309b6d8e13691677",
+  "codigo": 8,
+  "nombre": "1.6.0",
+  "archivo": "Automotriz-1.6.0.apk",
+  "tamano": 724032,
+  "sha256": "e9827aedcac179a24d5348e3c47a9f115e0e28977be00aa49924005a581d42df",
   "android": 26,
   "novedades": [
-    "La app se actualiza sola desde el juego",
-    "Los autos eléctricos ya no llevan parrilla",
-    "Autos modernos con proporciones, frentes y luces nuevos"
+    "Todos los autos rediseñados: costado, frente y cola",
+    "Los eléctricos llevan una sola marcha y la batería tiene que entrar en el auto",
+    "Cajas CVT y de ocho marchas",
+    "Las piezas anticuadas se notan en las ventas"
   ]
 }
