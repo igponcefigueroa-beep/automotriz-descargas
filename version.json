@@ -1,13 +1,13 @@
 {
-  "codigo": 9,
-  "nombre": "1.6.1",
-  "archivo": "Automotriz-1.6.1.apk",
+  "codigo": 10,
+  "nombre": "1.6.2",
+  "archivo": "Automotriz-1.6.2.apk",
   "tamano": 725660,
-  "sha256": "2126ced370d20ae0837c761842325153452f24ab072ca49a96f4a508cc718ebf",
+  "sha256": "a1244f4a2c5f0d3e2e0956931d78ceac82ba290f9c0da0c3a422fecf2f1e8293",
   "android": 26,
   "novedades": [
-    "Las ventanas siguen la curva real del techo",
-    "La moldura ya no pasa por encima de las ruedas",
-    "La tapa del baúl y el portón se adaptan a las luces traseras"
+    "Cabinas más grandes, con medidas de autos reales",
+    "Vidrios más altos y marcos más finos",
+    "En los autos grandes también crece la cabina"
   ]
 }
