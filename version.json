@@ -1,0 +1,13 @@
+{
+  "codigo": 7,
+  "nombre": "1.5.0",
+  "archivo": "Automotriz-1.5.0.apk",
+  "tamano": 714679,
+  "sha256": "0e70424303c158699be0e10333dd444f442ea7947f03cb0c309b6d8e13691677",
+  "android": 26,
+  "novedades": [
+    "La app se actualiza sola desde el juego",
+    "Los autos eléctricos ya no llevan parrilla",
+    "Autos modernos con proporciones, frentes y luces nuevos"
+  ]
+}
