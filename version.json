@@ -1,14 +1,13 @@
 {
-  "codigo": 13,
-  "nombre": "1.8.0",
-  "archivo": "Automotriz-1.8.0.apk",
-  "tamano": 752433,
-  "sha256": "3dba14a844ab6cb508f9db1ce35de1cb23de59967a56a485da31355e20fd8eb5",
+  "codigo": 14,
+  "nombre": "1.9.0",
+  "archivo": "Automotriz-1.9.0.apk",
+  "tamano": 754061,
+  "sha256": "bb877334da6ecd611169494e89d23983d86d886b9f0d1686c5657236d304af21",
   "android": 26,
   "novedades": [
-    "Los proveedores son empresas que crecen, quiebran y se venden",
-    "Las otras marcas les compran a los mismos proveedores",
-    "Contratos de 1, 3 o 5 años, con descuentos",
-    "Puedes comprar un proveedor"
+    "Desde 2000 los autos llevan chips, y a veces faltan",
+    "Las cajas, los frenos y las suspensiones superadas salen más baratas",
+    "Los neumáticos de invierno gustan donde nieva"
   ]
 }
