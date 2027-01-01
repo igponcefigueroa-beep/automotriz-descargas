@@ -1,14 +1,14 @@
 {
-  "codigo": 15,
-  "nombre": "1.10.0",
-  "archivo": "Automotriz-1.10.0.apk",
-  "tamano": 755693,
-  "sha256": "778065d0f41bf355dc37e3890ea908c7e7dd323dd45176e83394f95b9b47d5f7",
+  "codigo": 16,
+  "nombre": "1.11.0",
+  "archivo": "Automotriz-1.11.0.apk",
+  "tamano": 769498,
+  "sha256": "cd8a63d05361718ac183dddfee56c7f90ef6ed86a06c9f92bed686d1412e32c5",
   "android": 26,
   "novedades": [
-    "Proveedores de vidrios y de asientos",
-    "Autobombas, minibuses y autos de aeropuerto para el Estado",
-    "Los motores y los chasis superados salen más baratos",
-    "El frío acorta la autonomía de los eléctricos"
+    "El auto se gira con el dedo y se ve de todos lados",
+    "Piezas a medida con los proveedores",
+    "Rivales que diseñan autos para el Estado",
+    "Listas de elección más compactas"
   ]
 }
