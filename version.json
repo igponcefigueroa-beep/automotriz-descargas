@@ -1,15 +1,14 @@
 {
-  "codigo": 12,
-  "nombre": "1.7.0",
-  "archivo": "Automotriz-1.7.0.apk",
-  "tamano": 743835,
-  "sha256": "ad4806029f6d01c3ff1dda46e0d54c79819bb883e8746cf546ec85b639063e33",
+  "codigo": 13,
+  "nombre": "1.8.0",
+  "archivo": "Automotriz-1.8.0.apk",
+  "tamano": 752433,
+  "sha256": "3dba14a844ab6cb508f9db1ce35de1cb23de59967a56a485da31355e20fd8eb5",
   "android": 26,
   "novedades": [
-    "Autos solo para el Estado: patrulleros, ambulancias y más",
-    "Carrocería de súper deportivo",
-    "Cada categoría de carreras admite solo ciertos autos",
-    "Cada marca tiene un rasgo propio",
-    "Eléctricos con dos motores"
+    "Los proveedores son empresas que crecen, quiebran y se venden",
+    "Las otras marcas les compran a los mismos proveedores",
+    "Contratos de 1, 3 o 5 años, con descuentos",
+    "Puedes comprar un proveedor"
   ]
 }
