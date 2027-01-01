@@ -1,13 +1,14 @@
 {
-  "codigo": 14,
-  "nombre": "1.9.0",
-  "archivo": "Automotriz-1.9.0.apk",
-  "tamano": 754061,
-  "sha256": "bb877334da6ecd611169494e89d23983d86d886b9f0d1686c5657236d304af21",
+  "codigo": 15,
+  "nombre": "1.10.0",
+  "archivo": "Automotriz-1.10.0.apk",
+  "tamano": 755693,
+  "sha256": "778065d0f41bf355dc37e3890ea908c7e7dd323dd45176e83394f95b9b47d5f7",
   "android": 26,
   "novedades": [
-    "Desde 2000 los autos llevan chips, y a veces faltan",
-    "Las cajas, los frenos y las suspensiones superadas salen más baratas",
-    "Los neumáticos de invierno gustan donde nieva"
+    "Proveedores de vidrios y de asientos",
+    "Autobombas, minibuses y autos de aeropuerto para el Estado",
+    "Los motores y los chasis superados salen más baratos",
+    "El frío acorta la autonomía de los eléctricos"
   ]
 }
