@@ -1,14 +1,13 @@
 {
-  "codigo": 16,
-  "nombre": "1.11.0",
-  "archivo": "Automotriz-1.11.0.apk",
-  "tamano": 769498,
-  "sha256": "cd8a63d05361718ac183dddfee56c7f90ef6ed86a06c9f92bed686d1412e32c5",
+  "codigo": 17,
+  "nombre": "1.11.1",
+  "archivo": "Automotriz-1.11.1.apk",
+  "tamano": 771054,
+  "sha256": "97fb98d293a65a6f4c17429b3002aa9a61f17ab64dc6cf6f0ee533e78c0102af",
   "android": 26,
   "novedades": [
-    "El auto se gira con el dedo y se ve de todos lados",
-    "Piezas a medida con los proveedores",
-    "Rivales que diseñan autos para el Estado",
-    "Listas de elección más compactas"
+    "El descapotable ya no lleva un alerón flotando y tiene interior",
+    "Autos menos aplastados, con alturas reales",
+    "Dibujos más nítidos al girar el auto"
   ]
 }
