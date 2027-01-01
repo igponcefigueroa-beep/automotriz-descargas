@@ -1,13 +1,13 @@
 {
-  "codigo": 19,
-  "nombre": "1.13.0",
-  "archivo": "Automotriz-1.13.0.apk",
-  "tamano": 798364,
-  "sha256": "392cc1f988e3c37de7f838a80d06ceedf50fb54b22493f6a5389daffef1f30c4",
+  "codigo": 20,
+  "nombre": "1.14.0",
+  "archivo": "Automotriz-1.14.0.apk",
+  "tamano": 823728,
+  "sha256": "7f80846993d2c08478f30e39fd15740fd0ae4a76b07a75fe98544c7e74fa7fe8",
   "android": 26,
   "novedades": [
-    "Ofrece a los Estados un diseño con precio y plazo, sin tener el auto hecho: cobras un anticipo y lo desarrollas si ganas.",
-    "Adapta un auto que ya vendes para policía, bomberos, ambulancias o ejército. Cada país tiene sus límites para exportar y comprar.",
-    "Autos mejor dibujados: luces, carteles y caja de bomberos en todas las vistas y al girar, espejos y ruedas con volumen, y reflejos."
+    "Faros nuevos de todas las épocas: con reflector y aro cromado, rectangulares con estrías, proyectores y LED. También cambian las luces traseras.",
+    "Modelos 3D rehechos: carrocería con curvas de verdad según el año, parrilla, paragolpes, espejos y llantas en relieve, y cromados que reflejan.",
+    "Al girar el auto se ven los asientos, el tablero y el volante a través de los vidrios."
   ]
 }
