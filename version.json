@@ -1,13 +1,15 @@
 {
-  "codigo": 11,
-  "nombre": "1.6.3",
-  "archivo": "Automotriz-1.6.3.apk",
-  "tamano": 727682,
-  "sha256": "c98e435d4234d4c859ea57f8dd2c134a84cf599f8443d5f3140180968c728a1a",
+  "codigo": 12,
+  "nombre": "1.7.0",
+  "archivo": "Automotriz-1.7.0.apk",
+  "tamano": 743835,
+  "sha256": "ad4806029f6d01c3ff1dda46e0d54c79819bb883e8746cf546ec85b639063e33",
   "android": 26,
   "novedades": [
-    "Cada auto se juzga por su tamaño, carrocería y precio",
-    "Puedes elegir a qué público apunta",
-    "Las partidas largas avanzan más rápido"
+    "Autos solo para el Estado: patrulleros, ambulancias y más",
+    "Carrocería de súper deportivo",
+    "Cada categoría de carreras admite solo ciertos autos",
+    "Cada marca tiene un rasgo propio",
+    "Eléctricos con dos motores"
   ]
 }
