@@ -1,13 +1,13 @@
 {
-  "codigo": 17,
-  "nombre": "1.11.1",
-  "archivo": "Automotriz-1.11.1.apk",
-  "tamano": 771054,
-  "sha256": "97fb98d293a65a6f4c17429b3002aa9a61f17ab64dc6cf6f0ee533e78c0102af",
+  "codigo": 18,
+  "nombre": "1.12.0",
+  "archivo": "Automotriz-1.12.0.apk",
+  "tamano": 778990,
+  "sha256": "721ba41b4a6f4d75067eb897cd59c2e63b6b0b2cd84710ffe35c6328cba974b9",
   "android": 26,
   "novedades": [
-    "El descapotable ya no lleva un alerón flotando y tiene interior",
-    "Autos menos aplastados, con alturas reales",
-    "Dibujos más nítidos al girar el auto"
+    "Elige el logo de tu marca al fundarla: aparece en tus autos, adelante y atrás, y puedes cambiarlo cuando quieras.",
+    "Cada marca rival tiene su propio logo.",
+    "El precio de venta ya no queda tapado por el teclado, y se ajusta con botones de 5 %."
   ]
 }
