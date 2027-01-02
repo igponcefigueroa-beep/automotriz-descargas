@@ -1,13 +1,14 @@
 {
-  "codigo": 23,
-  "nombre": "1.15.2",
-  "archivo": "Automotriz-1.15.2.apk",
-  "tamano": 837032,
-  "sha256": "76d708d4525f93caf5ec2b9a6fc301530cde2e29e050c0c1a206a127714af2ce",
+  "codigo": 24,
+  "nombre": "1.16.0",
+  "archivo": "Automotriz-1.16.0.apk",
+  "tamano": 877163,
+  "sha256": "35da53cd09a74cf4b94af79175cff6bd4550ddc002e346105afd0808d2196f8b",
   "android": 26,
   "novedades": [
-    "Los guardabarros de los autos de los 50 tienen volumen: luz en el lomo y sombra contra la puerta",
-    "Sus curvas ya no chocan con las puertas ni con la tapa de combustible",
-    "Los pliegues de los autos modernos se afinan en las puntas"
+    "Las licitaciones del Estado avisan qué te falta investigar y cuándo saldría el auto de fábrica",
+    "Logos nuevos: 16 marcos, más de 50 figuras, fondos, metales, letras e ideas para empezar",
+    "Los autos del Estado llevan rótulos en la lengua inventada de cada país",
+    "En los autos del Estado solo se ofrecen las opciones de estilo que se ven, con franjas y pinturas reglamentarias"
   ]
 }
