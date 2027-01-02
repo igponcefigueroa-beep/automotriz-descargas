@@ -1,14 +1,12 @@
 {
-  "codigo": 24,
-  "nombre": "1.16.0",
-  "archivo": "Automotriz-1.16.0.apk",
-  "tamano": 877163,
-  "sha256": "35da53cd09a74cf4b94af79175cff6bd4550ddc002e346105afd0808d2196f8b",
+  "codigo": 25,
+  "nombre": "1.16.1",
+  "archivo": "Automotriz-1.16.1.apk",
+  "tamano": 877295,
+  "sha256": "0520a15a50a19bef9c19ec551e259d4da7e1e5e6235d0d7e0c60a58bc3b3b53f",
   "android": 26,
   "novedades": [
-    "Las licitaciones del Estado avisan qué te falta investigar y cuándo saldría el auto de fábrica",
-    "Logos nuevos: 16 marcos, más de 50 figuras, fondos, metales, letras e ideas para empezar",
-    "Los autos del Estado llevan rótulos en la lengua inventada de cada país",
-    "En los autos del Estado solo se ofrecen las opciones de estilo que se ven, con franjas y pinturas reglamentarias"
+    "El frente de la pickup de los 50 se dibujó de nuevo, con capó, cabina y guardabarros bien separados",
+    "La parrilla cromada es más ancha en todas las pickups"
   ]
 }
