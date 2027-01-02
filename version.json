@@ -1,15 +1,13 @@
 {
-  "codigo": 22,
-  "nombre": "1.15.1",
-  "archivo": "Automotriz-1.15.1.apk",
-  "tamano": 835769,
-  "sha256": "0aff4b3e97e24163c73fe8ccc6c9dfdc16c573d394e38cc47f44f24e2c5a6420",
+  "codigo": 23,
+  "nombre": "1.15.2",
+  "archivo": "Automotriz-1.15.2.apk",
+  "tamano": 837032,
+  "sha256": "76d708d4525f93caf5ec2b9a6fc301530cde2e29e050c0c1a206a127714af2ce",
   "android": 26,
   "novedades": [
-    "Molduras, franjas, protectores y luces se adaptan a cada silueta, sin pisar ruedas ni faros",
-    "Los autos para el Estado se diseñan y guardan gratis: el desarrollo se paga solo si ganas la licitación",
-    "Adapta un auto de calle para el Estado también desde Mundo, Flotas",
-    "Las fechas de las licitaciones ya no cambian de mes a mes",
-    "Cada auto nuevo empieza con la parrilla del último; se quitó el rasgo de la marca"
+    "Los guardabarros de los autos de los 50 tienen volumen: luz en el lomo y sombra contra la puerta",
+    "Sus curvas ya no chocan con las puertas ni con la tapa de combustible",
+    "Los pliegues de los autos modernos se afinan en las puntas"
   ]
 }
