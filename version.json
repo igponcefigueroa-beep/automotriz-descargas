@@ -1,12 +1,15 @@
 {
-  "codigo": 25,
-  "nombre": "1.16.1",
-  "archivo": "Automotriz-1.16.1.apk",
-  "tamano": 877295,
-  "sha256": "0520a15a50a19bef9c19ec551e259d4da7e1e5e6235d0d7e0c60a58bc3b3b53f",
+  "codigo": 26,
+  "nombre": "1.17.0",
+  "archivo": "Automotriz-1.17.0.apk",
+  "tamano": 882485,
+  "sha256": "9cf8468f9929b84ea2a3116d17600598ee0647950b3ee7bc4a0f94bbeb0db408",
   "android": 26,
   "novedades": [
-    "El frente de la pickup de los 50 se dibujó de nuevo, con capó, cabina y guardabarros bien separados",
-    "La parrilla cromada es más ancha en todas las pickups"
+    "Costado, frente y cola tienen las mismas alturas y la misma escala",
+    "Los contratos se ven desde que los firmas, con su estado",
+    "Los contratos que exigen fabricar en el país salen solo de tu planta de ahí",
+    "Molduras, dos tonos y madera siguen los guardabarros salientes",
+    "Neumáticos con el ancho de cada época"
   ]
 }
