@@ -1,14 +1,15 @@
 {
-  "codigo": 21,
-  "nombre": "1.15.0",
-  "archivo": "Automotriz-1.15.0.apk",
-  "tamano": 831381,
-  "sha256": "34eacfdbf95aa550fb540c3978047e6b58aa0beec63066a4efa6d0cda3d223a3",
+  "codigo": 22,
+  "nombre": "1.15.1",
+  "archivo": "Automotriz-1.15.1.apk",
+  "tamano": 835769,
+  "sha256": "0aff4b3e97e24163c73fe8ccc6c9dfdc16c573d394e38cc47f44f24e2c5a6420",
   "android": 26,
   "novedades": [
-    "Todos los autos dibujados de nuevo: 39 siluetas de 1950 a 2040, de costado, de frente y de atrás.",
-    "En el paso Forma eliges la silueta, de tu época o de una anterior, y ajustas apenas el largo y la altura.",
-    "Patrulleros, ambulancias, bomberos y demás autos del Estado, con su equipo en todas las épocas.",
-    "Ya no está la vista 3D. Tus partidas guardadas siguen funcionando."
+    "Molduras, franjas, protectores y luces se adaptan a cada silueta, sin pisar ruedas ni faros",
+    "Los autos para el Estado se diseñan y guardan gratis: el desarrollo se paga solo si ganas la licitación",
+    "Adapta un auto de calle para el Estado también desde Mundo, Flotas",
+    "Las fechas de las licitaciones ya no cambian de mes a mes",
+    "Cada auto nuevo empieza con la parrilla del último; se quitó el rasgo de la marca"
   ]
 }
